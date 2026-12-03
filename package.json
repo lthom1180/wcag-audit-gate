@@ -1,0 +1,26 @@
+{
+  "name": "wcag-audit-gate",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A reusable GitHub Action + lightweight reporting dashboard that runs headless browser accessibility audits (axe-core / Playwright) against pull-request preview URLs, categorizes violations by WCAG 2.1 AA success criteria, and uses an LLM to suggest concrete, accessible HTML/ARIA code patches in the PR comment.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^26.6.11",
+    "eslint": "^9.39.5",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^4.1.12"
+  }
+}
